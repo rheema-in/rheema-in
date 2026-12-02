@@ -3,11 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>RHEEMA Stainless Steel Tumbler 900 ml — ₹699</title>
-<meta name="description" content="RHEEMA Stainless Steel Tumbler 900 ml — vacuum insulated, BPA-free, reusable straw, carry handle. ₹699 (was ₹999).">
+<title>RHEEMA Stainless Steel Tumbler 900 ml</title>
+<meta name="description" content="RHEEMA Stainless Steel Tumbler 900 ml — vacuum insulated, BPA-free, reusable straw, carry handle.">
 <link rel="canonical" href="https://www.rheema.in/tumbler.html">
-<meta property="og:title" content="RHEEMA Stainless Steel Tumbler 900 ml — ₹699">
-<meta property="og:description" content="RHEEMA Stainless Steel Tumbler 900 ml — vacuum insulated, BPA-free, reusable straw, carry handle. ₹699 (was ₹999).">
+<meta property="og:title" content="RHEEMA Stainless Steel Tumbler 900 ml">
+<meta property="og:description" content="RHEEMA Stainless Steel Tumbler 900 ml — vacuum insulated, BPA-free, reusable straw, carry handle.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.rheema.in/tumbler.html">
 <meta property="og:image" content="https://www.rheema.in/tumbler.jpg">
@@ -238,14 +238,14 @@ fbq('track', 'PageView');
         <span class="badge">New Product</span>
         <h2>RHEEMA Premium Stainless Steel Tumbler</h2>
         <div class="tagline">Premium Hydration for Everyday Living.</div>
-        <div class="price">₹699 <s>₹999</s><span class="save-chip">Save ₹300</span></div>
+        
         <div class="buy-row">
           <div class="qty-picker" aria-label="Quantity">
             <button type="button" id="qtyMinus" aria-label="Decrease quantity">&minus;</button>
             <span id="qtyVal">1</span>
             <button type="button" id="qtyPlus" aria-label="Increase quantity">+</button>
           </div>
-          <button type="button" class="btn" id="addToCart">Add to Cart &mdash; ₹699</button>
+          <button type="button" class="btn" id="addToCart">Add to Cart</button>
         </div>
         <ul class="specs">
           <li><strong>Capacity:</strong> 900 ml</li>
@@ -375,7 +375,7 @@ fbq('track', 'PageView');
   </div>
   <div class="cart-items" id="cartItems"></div>
   <div class="cart-foot">
-    <div class="cart-total"><span>Total</span><span id="cartTotal">₹0</span></div>
+    <div class="cart-total" style="display:none"><span>Total</span><span id="cartTotal">₹0</span></div>
     <div class="cart-delivery">Enter your delivery address above &mdash; no WhatsApp needed.</div>
     <form class="addr-form" id="addrForm" novalidate>
       <label for="addrName">Full name</label>
@@ -430,7 +430,7 @@ fbq('track', 'PageView');
       box.innerHTML = '<div class="cart-empty">Your cart is empty.<br>Add the tumbler to get started.</div>';
     } else {
       box.innerHTML = cart.map(function(it,idx){
-        return '<div class="cart-item"><img src="tumbler.jpg" alt=""><div class="cart-item-info"><b>'+NAME+'</b><small>'+fmt(PRICE)+' each</small><div class="cart-item-qty"><button type="button" data-dec="'+idx+'">&minus;</button><span>'+it.qty+'</span><button type="button" data-inc="'+idx+'">+</button></div></div><div><div style="font-weight:800">'+fmt(it.qty*PRICE)+'</div><button type="button" class="cart-remove" data-rem="'+idx+'">Remove</button></div></div>';
+        return '<div class="cart-item"><img src="tumbler.jpg" alt=""><div class="cart-item-info"><b>'+NAME+'</b><div class="cart-item-qty"><button type="button" data-dec="'+idx+'">&minus;</button><span>'+it.qty+'</span><button type="button" data-inc="'+idx+'">+</button></div></div><div><button type="button" class="cart-remove" data-rem="'+idx+'">Remove</button></div></div>';
       }).join('');
     }
     document.getElementById('cartTotal').textContent = fmt(total());
